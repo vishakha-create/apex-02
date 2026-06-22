@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Contact Form and To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation (Flexbox) -->
+    <nav>
+        <h2>Task 2 Project</h2>
+        <ul>
+            <li><a href="#contact">Contact Form</a></li>
+            <li><a href="#todo">To-Do List</a></li>
+        </ul>
+    </nav>
+
+    <!-- Grid Layout -->
+    <div class="grid-container">
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input type="text" id="name" placeholder="Enter Name">
+
+                <input type="email" id="email" placeholder="Enter Email">
+
+                <textarea id="message"
+                    placeholder="Enter Message"></textarea>
+
+                <button type="submit">Submit</button>
+
+                <p id="formError"></p>
+
+            </form>
+        </section>
+
+        <!-- To-Do List -->
+        <section id="todo">
+
+            <h2>Dynamic To-Do List</h2>
+
+            <input type="text"
+                   id="taskInput"
+                   placeholder="Enter Task">
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
